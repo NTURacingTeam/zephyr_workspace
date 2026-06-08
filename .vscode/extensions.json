@@ -1,6 +1,7 @@
 {
     "recommendations": [
         "cschlosser.doxdocgen",
+        "llvm-vs-code-extensions.vscode-clangd",
         "luveti.kconfig",
         "marus25.cortex-debug",
         "ms-vscode.cpptools-extension-pack",

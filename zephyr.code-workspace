@@ -43,12 +43,12 @@
             "cmake_opts": "-DCONFIG_COMPILER_SAVE_TEMPS=y"
         },
 
-        "C_Cpp.default.compilerPath": "${config:zephyr_sdk_path}/bin/arm-zephyr-eabi-gcc",
-        "C_Cpp.default.compileCommands": "${config:app.build_dir}/compile_commands.json",
-        "C_Cpp.default.includePath": [
-            "${workspaceFolder:zephyr_workspace}/zephyr",
-            "${config:zephyr_sdk_path}/arm-zephyr-eabi/include",
-            "${config:zephyr_sdk_path}/arm-zephyr-eabi/sys-include"
+        "C_Cpp.intelliSenseEngine": "disabled",
+        "clangd.arguments": [
+            "--compile-commands-dir=${config:app.build_dir}/compile_commands.json",
+            "--query-driver=${config:zephyr_sdk_path}/bin/arm-zephyr-eabi-gcc",
+            "--background-index",
+            "-j=4"
         ],
 
         "[c]": {
