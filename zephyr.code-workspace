@@ -6,7 +6,7 @@
         },
         {
             "name": "app",
-            "path": "blink"
+            "path": "nturt_vcu"
         }
     ],
 
@@ -20,12 +20,12 @@
         // board support package
         "bsp": {
             // "board": "nucleo_g431kb", "soc": "stm32_g432kb", "vendor": "st", "board_root": "${workspaceFolder:zephyr_workspace}/zephyr/boards",
-            "board": "nucleo_g474re", "soc": "stm32_g474re", "vendor": "st", "board_root": "${workspaceFolder:zephyr_workspace}/zephyr/boards",
+            // "board": "nucleo_g474re", "soc": "stm32_g474re", "vendor": "st", "board_root": "${workspaceFolder:zephyr_workspace}/zephyr/boards",
             // "board": "nucleo_h723zg", "soc": "stm32_h723zg", "vendor": "st", "board_root": "${workspaceFolder:zephyr_workspace}/zephyr/boards",
             // "board": "nucleo_h743zi", "soc": "stm32_h743zi", "vendor": "st", "board_root": "${workspaceFolder:zephyr_workspace}/zephyr/boards",
             // "board": "stm32_min_dev", "soc": "stm32_f103c8", "vendor": "others", "board_root": "${workspaceFolder:zephyr_workspace}/zephyr/boards",
 
-            // "board": "ep6_vcu", "soc": "stm32_h743zi", "vendor": "nturt", "board_root": "${workspaceFolder:zephyr_workspace}/nturt_zephyr_common/boards",
+            "board": "ep6_vcu", "soc": "stm32_h743zi", "vendor": "nturt", "board_root": "${workspaceFolder:zephyr_workspace}/nturt_zephyr_common/boards",
 
             // "board": "native_sim",
 
