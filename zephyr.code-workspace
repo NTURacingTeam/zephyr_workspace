@@ -11,7 +11,7 @@
     ],
 
     "settings": {
-        "west": "/usr/local/bin/west",
+        "west": "/opt/python/venv/bin/west",
         "zephyr_sdk_path": "/opt/toolchains/zephyr-sdk-${env:ZSDK_VERSION}",
         "twister":  {
             "host_test_arch": "native_sim",
@@ -26,6 +26,7 @@
             // "board": "stm32_min_dev", "soc": "stm32_f103c8", "vendor": "others", "board_root": "${workspaceFolder:zephyr_workspace}/zephyr/boards",
 
             // "board": "ep6_vcu", "soc": "stm32_h743zi", "vendor": "nturt", "board_root": "${workspaceFolder:zephyr_workspace}/nturt_zephyr_common/boards",
+            // "board": "pcan_pro", "soc": "stm32_f405rg", "vendor": "nturt", "board_root": "${workspaceFolder:zephyr_workspace}/cannectivity/boards",
 
             // "board": "native_sim",
 
@@ -48,7 +49,7 @@
             "--compile-commands-dir=/workdir/blink/build",
             "--query-driver=/opt/toolchains/zephyr-sdk-0.16.9/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc",
             "--background-index",
-            "-j=$(nproc)",
+            "-j=16",
         ],
 
         "[c]": {

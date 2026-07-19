@@ -1,7 +1,7 @@
 services:
   zephyr:
     build: .
-    image: zephyr
+    image: zephyr:v0.29.2
     container_name: zephyr
     hostname: zephyr
     user: user:user

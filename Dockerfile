@@ -1,10 +1,9 @@
-# docker image for zephyr 3.7 LTS
-FROM ghcr.io/zephyrproject-rtos/zephyr-build:v0.26-branch
+FROM zephyrprojectrtos/zephyr-build:v0.29.2
 
 ARG DOXYGEN_VERSION=1.12.0
 ENV DOXYGEN_VERSION=$DOXYGEN_VERSION
 
-ENV PATH=$PATH:/opt/toolchains/zephyr-sdk-${ZSDK_VERSION}/sysroots/x86_64-pokysdk-linux/usr/bin
+ENV PATH=$PATH:/opt/toolchains/zephyr-sdk-${ZSDK_VERSION}/hosttools/sysroots/x86_64-pokysdk-linux/usr/bin
 
 # switch to root user for elevated permission
 USER root
