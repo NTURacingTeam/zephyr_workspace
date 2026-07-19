@@ -45,10 +45,10 @@
 
         "C_Cpp.intelliSenseEngine": "disabled",
         "clangd.arguments": [
-            "--compile-commands-dir=${config:app.build_dir}/compile_commands.json",
-            "--query-driver=${config:zephyr_sdk_path}/bin/arm-zephyr-eabi-gcc",
+            "--compile-commands-dir=/workdir/blink/build",
+            "--query-driver=/opt/toolchains/zephyr-sdk-0.16.9/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc",
             "--background-index",
-            "-j=4"
+            "-j=$(nproc)",
         ],
 
         "[c]": {
